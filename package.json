@@ -1,0 +1,8 @@
+{
+  "name": "unem-iscae-autosync-worker",
+  "version": "1.0.0",
+  "private": true,
+  "main": "worker.js",
+  "scripts": { "start": "node worker.js" },
+  "dependencies": { "nodemailer": "^6.9.14", "playwright": "1.48.0" }
+}
